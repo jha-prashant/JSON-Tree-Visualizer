@@ -1,0 +1,20 @@
+{
+  "user": {
+    "id": 1,
+    "name": "Prashant",
+    "address": {
+      "city": "Patna",
+      "zip": "800001"
+    },
+    "projects": [
+      { "name": "Visualizer", "lang": "React" },
+      { "name": "API", "lang": "Python" }
+    ]
+  },
+  "items": [
+    { "id": 101, "name": "item-1" },
+    { "id": 102, "name": "item-2" }
+  ],
+  "active": true,
+  "count": null
+}
